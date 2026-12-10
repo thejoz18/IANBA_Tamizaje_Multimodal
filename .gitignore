@@ -1,0 +1,10 @@
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+ianba_datos/
+salidas/
+*.joblib
+*.py[cod]
